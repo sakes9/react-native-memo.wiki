@@ -186,17 +186,17 @@
 
 ## その他推奨拡張機能
 
-1. **Code Spell Checker**  
+1. **[Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)**  
    スペルミスを検出してハイライトします。
 
-2. **Indent Rainbow**  
+2. **[indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)**  
    インデントの深さを色分けして表示します。
 
-3. **Trailing Spaces**  
+3. **[Trailing Spaces](https://marketplace.visualstudio.com/items?itemName=shardulm94.trailing-spaces)**  
    不要な末尾スペースを検出してハイライトします。
 
-4. **VSCode Icons**  
+4. **[vscode-icons](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)**  
    ファイルやフォルダにアイコンを適用して視認性を向上させます。
 
-5. **Zenkaku**  
-   全角スペースや文字をハイライトして検出します。
+5. **[zenkaku](https://marketplace.visualstudio.com/items?itemName=mosapride.zenkaku)**  
+   全角スペースをハイライトして検出します。
