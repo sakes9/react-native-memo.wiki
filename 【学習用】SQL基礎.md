@@ -10,7 +10,7 @@ $ mkdir ~/Desktop/study-sql
 
 1. [公式サイト](https://sqlitebrowser.org/dl/)にアクセスして、インストーラーをダウンロードします。
 
-   ![sqlite_install_01 drawio](https://user-images.githubusercontent.com/97431640/187019954-26958537-94b3-4dd6-9ca2-372d2a7ba51b.svg)
+   <img width="500" alt="sqlite_install_01" src="https://user-images.githubusercontent.com/97431640/187019954-26958537-94b3-4dd6-9ca2-372d2a7ba51b.svg">
 
 2. インストーラーを実行します。
 3. アプリを起動します。
@@ -19,16 +19,16 @@ $ mkdir ~/Desktop/study-sql
 
 1. メニューバーの「DB Browser for SQLite」から「Preferences」を選択します。
 
-   ![sqlite_language_setting_01 drawio](https://user-images.githubusercontent.com/97431640/187020007-d6794510-752c-48db-b2f6-5468e2ba98f5.svg)
+   <img width="500" alt="sqlite_language_setting_01" src="https://user-images.githubusercontent.com/97431640/187020007-d6794510-752c-48db-b2f6-5468e2ba98f5.svg">
 
 2. 「Language」から「Japanese（Japan）」を選び「Sava」を押下します。
 
-   ![sqlite_language_setting_02 drawio](https://user-images.githubusercontent.com/97431640/187020015-4522e6c2-cd3e-4f6d-a42a-b257fb89cf6f.svg)
+   <img width="500" alt="sqlite_language_setting_02" src="https://user-images.githubusercontent.com/97431640/187020015-4522e6c2-cd3e-4f6d-a42a-b257fb89cf6f.svg">
 
 3. アプリを再起動します。
 4. 日本語になっていればOKです。
 
-   ![sqlite_language_setting_03 drawio](https://user-images.githubusercontent.com/97431640/187020020-f320a6c8-ad05-4191-8369-2080e86c5f5b.svg)
+   <img width="500" alt="sqlite_language_setting_03" src="https://user-images.githubusercontent.com/97431640/187020020-f320a6c8-ad05-4191-8369-2080e86c5f5b.svg">
 
 ## その他設定
 
@@ -37,13 +37,13 @@ $ mkdir ~/Desktop/study-sql
 - コード補完の有効化します。
 - キーワードを大文字にします。
 
-1. メニューバーの「DB Browser for SQLite」から「Preferences」を選択
+1. メニューバーの「DB Browser for SQLite」から「Preferences」を選択します
 
-    ![sqlite_other_setting_01 drawio](https://user-images.githubusercontent.com/97431640/187020097-9106dc7b-5e99-4f45-9de8-aec66bf48fbb.svg)
+   <img width="500" alt="sqlite_other_setting_01" src="https://user-images.githubusercontent.com/97431640/187020097-9106dc7b-5e99-4f45-9de8-aec66bf48fbb.svg">
    
-2. メニューから「SQL」を選択し、「コード補完」と「キーワードを大文字に」にチェックを入れて「Save」を押下
+2. メニューから「SQL」を選択し、「コード補完」と「キーワードを大文字に」にチェックを入れて「Save」を押下します
 
-    ![sqlite_other_setting_02 drawio](https://user-images.githubusercontent.com/97431640/187020123-5b8b08f3-014f-41c1-b19d-b865d26eb5dc.svg)
+   <img width="500" alt="sqlite_other_setting_02" src="https://user-images.githubusercontent.com/97431640/187020123-5b8b08f3-014f-41c1-b19d-b865d26eb5dc.svg">
 
 ### データ閲覧
 
@@ -51,36 +51,37 @@ $ mkdir ~/Desktop/study-sql
 
 1. メニューバーの「DB Browser for SQLite」から「Preferences」を選択します。
 
-    ![sqlite_other_setting_01 drawio](https://user-images.githubusercontent.com/97431640/187020117-b002493b-d085-4b06-b34b-5d40a07e8901.svg)
+   <img width="500" alt="sqlite_other_setting_01" src="https://user-images.githubusercontent.com/97431640/187020117-b002493b-d085-4b06-b34b-5d40a07e8901.svg">
 
 2. メニューから「データ閲覧」を選択し、「フォント」と「フォントサイズ」に任意の値を選択・入力して「Save」を押下します。
 
-   ![sqlite_other_setting_03 drawio](https://user-images.githubusercontent.com/97431640/187020043-b9c52478-4f0d-4ada-85bd-cd692213f5b3.svg)
+   <img width="500" alt="sqlite_other_setting_02" src="https://user-images.githubusercontent.com/97431640/187020043-b9c52478-4f0d-4ada-85bd-cd692213f5b3.svg">
 
 # SQL学習
 
 ## テーブル設計
 
 ### ER図
-![ER図 drawio](https://user-images.githubusercontent.com/97431640/187053859-828fed4a-bb1a-4f50-8eb6-39b1afe0981f.svg)
+
+<img width="500" alt="ER図" src="https://user-images.githubusercontent.com/97431640/187053859-828fed4a-bb1a-4f50-8eb6-39b1afe0981f.svg">
 
 ### テーブル定義
 
 #### roles（役割）
 
-![roles drawio](https://user-images.githubusercontent.com/97431640/187221026-c0c61de4-312c-4f48-9a06-18abecf6b626.svg)
+<img width="700" alt="roles" src="https://user-images.githubusercontent.com/97431640/187221026-c0c61de4-312c-4f48-9a06-18abecf6b626.svg">
 
 #### employees（社員）
 
-![employees drawio](https://user-images.githubusercontent.com/97431640/187221070-7db96e4f-cde2-4cef-ac97-8f608861832e.svg)
+<img width="700" alt="employees" src="https://user-images.githubusercontent.com/97431640/187221070-7db96e4f-cde2-4cef-ac97-8f608861832e.svg">
 
 #### projects（プロジェクト）
 
-![projects drawio](https://user-images.githubusercontent.com/97431640/187221101-124cc0bf-760d-4863-99df-fb2848db0b90.svg)
+<img width="700" alt="projects" src="https://user-images.githubusercontent.com/97431640/187221101-124cc0bf-760d-4863-99df-fb2848db0b90.svg">
 
 #### departments（部署）
 
-![departments drawio](https://user-images.githubusercontent.com/97431640/187221146-19036483-ce27-4bf6-a089-134b52e8a8c4.svg)
+<img width="700" alt="departments" src="https://user-images.githubusercontent.com/97431640/187221146-19036483-ce27-4bf6-a089-134b52e8a8c4.svg">
 
 ### SQL
 
