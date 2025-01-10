@@ -5,13 +5,13 @@
 1. プロジェクトを作成します
 
    ```bash
-   $ mkdir ~/Desktop/study-tsc
+   mkdir ~/Desktop/study-tsc
    ```
 
 1. プロジェクトへ移動します
 
    ```bash
-   $ cd ~/Desktop/study-tsc
+   cd ~/Desktop/study-tsc
    ```
 
 ## TypeScriptインストール
@@ -19,19 +19,19 @@
 1. プロジェクトを初期化します
 
    ```
-   $ npm init -y
+   npm init -y
    ```
 
 1. 下記のコマンドを実行してインストールします
 
    ```bash
-   $ npm install typescript
+   npm install typescript
    ```
 
 1. バージョンを確認します
 
    ```bash
-   $ npx tsc --version
+   npx tsc --version
    ```
 
 ## トランスパイル設定
@@ -39,7 +39,7 @@
 - `tsconfig.json` を作成します
 
     ```bash
-    $ npx tsc --init
+    npx tsc --init
     ```
 
 - `tsconfig.json` を設定します
@@ -65,13 +65,13 @@
 1. `src`フォルダを作成します
 
    ```bash
-   $ mkdir ./src
+   mkdir ./src
    ```
 
 1. `src/index.ts` を作成します
 
    ```bash
-   $ touch ./src/index.ts
+   touch ./src/index.ts
    ```
 
 1. `src/index.ts` を編集します
@@ -94,13 +94,13 @@
 1. トランスパイルを実行します
 
    ```bash
-   $ npx tsc
+   npx tsc
    ```
 
 1. プログラムを実行します
 
    ```bash
-   $ node ./dist/index.js
+   node ./dist/index.js
    ```
 
 ## Watchモード
@@ -108,5 +108,5 @@
 Watchモードで実行します
 
 ```bash
-$ npx tsc --watch
+npx tsc --watch
 ```
