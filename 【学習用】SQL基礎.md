@@ -1,6 +1,6 @@
 # 学習環境の準備
 
-## 学習フォルダ作成
+## 学習用フォルダ作成
 
 ```bash
 $ mkdir ~/Desktop/study-sql
