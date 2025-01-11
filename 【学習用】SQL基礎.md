@@ -3,7 +3,7 @@
 ## 学習用フォルダ作成
 
 ```bash
-$ mkdir ~/Desktop/study-sql
+mkdir ~/Desktop/study-sql
 ```
 
 ## DB Browser for SQLite インストール
