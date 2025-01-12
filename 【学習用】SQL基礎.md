@@ -4,7 +4,7 @@
 
 1. 下記のリンクにアクセスして、インストーラーをダウンロードします。
 
-   https://sqlitebrowser.org/dl/
+   <a href="https://sqlitebrowser.org/dl/" target="_blank">SQLiteインストーラーをダウンロード</a>
 
    <img width="500" alt="sqlite_install_01" src="https://user-images.githubusercontent.com/97431640/187019954-26958537-94b3-4dd6-9ca2-372d2a7ba51b.svg">
 
