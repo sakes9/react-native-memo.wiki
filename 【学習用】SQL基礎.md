@@ -1,11 +1,5 @@
 # 学習環境の準備
 
-## 学習用フォルダ作成
-
-```bash
-mkdir ~/Desktop/study-sql
-```
-
 ## DB Browser for SQLite インストール
 
 1. 下記のリンクにアクセスして、インストーラーをダウンロードします。
