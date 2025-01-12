@@ -65,7 +65,7 @@ mkdir ~/Desktop/study-sql
 
 ### ER図
 
-<img width="500" alt="ER図" src="https://user-images.githubusercontent.com/97431640/187053859-828fed4a-bb1a-4f50-8eb6-39b1afe0981f.svg">
+<img width="700" alt="ER図" src="https://user-images.githubusercontent.com/97431640/187053859-828fed4a-bb1a-4f50-8eb6-39b1afe0981f.svg">
 
 ### テーブル定義
 
