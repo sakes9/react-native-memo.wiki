@@ -8,7 +8,9 @@ mkdir ~/Desktop/study-sql
 
 ## DB Browser for SQLite インストール
 
-1. [公式サイト](https://sqlitebrowser.org/dl/)にアクセスして、インストーラーをダウンロードします。
+1. 下記のリンクにアクセスして、インストーラーをダウンロードします。
+
+   https://sqlitebrowser.org/dl/
 
    <img width="500" alt="sqlite_install_01" src="https://user-images.githubusercontent.com/97431640/187019954-26958537-94b3-4dd6-9ca2-372d2a7ba51b.svg">
 
