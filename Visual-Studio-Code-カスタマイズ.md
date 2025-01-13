@@ -1,5 +1,7 @@
 ## [Color Highlight](https://marketplace.visualstudio.com/items?itemName=naumovs.color-highlight)
 
+   エディタ上の色コードに視覚的に色をつけます。
+
 ### 拡張機能をインストール
 
 1. **Visual Studio Code を起動して、拡張機能を開く**  
