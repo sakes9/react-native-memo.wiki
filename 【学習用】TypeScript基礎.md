@@ -25,7 +25,7 @@
 1. 下記のコマンドを実行してインストールします
 
    ```bash
-   npm install typescript
+   npm install typescript@5.7.3
    ```
 
 1. バージョンを確認します
